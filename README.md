@@ -31,7 +31,7 @@ flowchart LR
   I --> J["Aggregate (mean / std / robust)"]
   J --> K["Pareto Plot (quality vs latency)"]
   K --> L["Write outputs/ (CSV + PNG)"]
-
+```
 
 ---
 
