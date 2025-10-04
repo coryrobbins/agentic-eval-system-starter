@@ -55,3 +55,14 @@ Outputs:
 * `outputs/pareto_quality_vs_latency.png`
 
 
+## 🔐 Security & Environment
+
+- All secrets live in `.env` (ignored by Git).  
+- Never commit API keys; use `${ENV:default}` placeholders in YAML.  
+- For CI, add secrets in **Settings → Secrets and variables → Actions**.  
+- Local run example:
+  ```bash
+  source .venv/bin/activate
+  export $(grep -v '^#' .env | xargs)
+  python -m agentic_eval.cli --config configs/defaults.yaml --n-points 32
+
