@@ -1,0 +1,3 @@
+{"id": "q1", "task": "qa", "prompt": "What is the capital of France?"}
+{"id": "q2", "task": "summarize", "prompt": "Summarize: Transformers enable parallel sequence modeling via attention."}
+{"id": "q3", "task": "creative", "prompt": "Write a two-sentence product tagline for a modular blueprint extractor."}
