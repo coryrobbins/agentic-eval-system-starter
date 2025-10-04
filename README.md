@@ -65,4 +65,24 @@ Outputs:
   source .venv/bin/activate
   export $(grep -v '^#' .env | xargs)
   python -m agentic_eval.cli --config configs/defaults.yaml --n-points 32
+  
+  # run a DOE sweep, produce CSVs + Pareto image
+  make run
+
+  # build the compact HTML report
+  make report    # uses: scripts/make_report.py --compact
+
+  # open it (macOS)
+  open outputs/report.html  
+
+
+  Run it
+  
+  make run
+  # compact mode on by default via --compact flag in your Makefile (you can add it)
+  report:
+  python scripts/make_report.py --out outputs --top-n 12 --compact
+  open outputs/report.html```
+
+If you want a “wide/advanced” mode, run without --compact to include all decode columns.
 
