@@ -212,3 +212,7 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 >>>>>>> 856e6f98c1b2df6feb56652f2cb7963966a846f6
+
+# build artifacts
+src/*.egg-info/
+.env
