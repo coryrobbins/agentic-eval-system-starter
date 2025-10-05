@@ -1,5 +1,5 @@
 # from ~/Projects/agentic-eval-starter
-cat > README.md <<'MD'
+
 # agentic-eval-system-starter
 
 [![Build](https://github.com/coryrobbins/agentic-eval-system-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/coryrobbins/agentic-eval-system-starter/actions/workflows/ci.yml)
